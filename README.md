@@ -13,9 +13,9 @@
 
 ![Weekly schedule with the cell editor open](docs/screenshots/schedule.png)
 
-| Employees' availability appears as dashed suggestions ("Evening?") in the owner's schedule | Positions, each with its own colour |
+| Employees' availability appears as dashed suggestions ("Evening?") in the owner's schedule |
 | --- | --- |
-| ![Availability suggestions in the schedule](docs/screenshots/availability-hints.png) | ![Positions](docs/screenshots/positions.png) |
+| ![Availability suggestions in the schedule](docs/screenshots/availability-hints.png) | 
 
 ## Overview
 
